@@ -9,7 +9,7 @@ export default defineConfig({
     tailwindcss()
   ],
   build: {
-    outDir: 'build', 
+    outDir: 'dist',
   },
   server: {
     port: 5175,
