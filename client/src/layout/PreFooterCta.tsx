@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import React from "react";
 import { motion } from "motion/react";
 import SplitCtaButton from "../ui/SplitCtaButton";
 import SectionBadge from "../ui/SectionBadge";
@@ -86,14 +86,17 @@ const DRAGGABLE_POLAROIDS: DraggablePolaroid[] = [
   },
 ];
 
-const PreFooterCta: React.FC = () => {
-  const sectionRef = useRef<HTMLElement>(null);
+export interface PreFooterCtaProps {
+  title?: string;
+  subtitle?: string;
+}
 
+const PreFooterCta: React.FC<PreFooterCtaProps> = ({
+  title = "Let’s Bring Your Story to Life",
+  subtitle = "Whether you're filming your first company video or launching a regional campaign, we're ready to roll.",
+}) => {
   return (
-    <section
-      ref={sectionRef}
-      className="relative w-full bg-white text-black pt-16 sm:pt-20 md:pt-24 pb-52 sm:pb-60 md:pb-68 lg:pb-76 overflow-hidden select-none"
-    >
+    <section className="relative w-full bg-white text-black pt-16 sm:pt-20 md:pt-24 pb-52 sm:pb-60 md:pb-68 lg:pb-76 overflow-hidden select-none">
       {/* Center Content */}
       <div className="relative z-30 max-w-360 2xl:max-w-400 mx-auto px-8 sm:px-14 lg:px-20 xl:px-28 pointer-events-none">
         <div className="text-center max-w-3xl mx-auto flex flex-col items-center">
@@ -103,14 +106,13 @@ const PreFooterCta: React.FC = () => {
           </div>
 
           {/* Title */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-gobold font-bold uppercase tracking-tight text-black leading-[1.02]">
-            Let&rsquo;s Bring Your Story to Life
+          <h2 className="heading-h2 text-black">
+            {title}
           </h2>
 
           {/* Subtitle */}
-          <p className="mt-4 text-neutral-700 font-poppins text-sm sm:text-base md:text-lg leading-relaxed max-w-xl mx-auto">
-            Whether you&apos;re filming your first company video or launching a
-            regional campaign, we&apos;re ready to roll.
+          <p className="mt-4 text-neutral-700 body-lead max-w-xl mx-auto">
+            {subtitle}
           </p>
 
           {/* Action Buttons */}
@@ -131,9 +133,9 @@ const PreFooterCta: React.FC = () => {
           <motion.div
             key={item.id}
             drag
-            dragConstraints={sectionRef}
-            dragElastic={0.08}
-            dragMomentum={false}
+            dragSnapToOrigin
+            dragElastic={0.45}
+            dragTransition={{ bounceStiffness: 260, bounceDamping: 22 }}
             initial={{ rotate: item.rotate }}
             whileHover={{ scale: 1.03, zIndex: 40 }}
             whileDrag={{ scale: 1.06, zIndex: 50, cursor: "grabbing" }}
@@ -162,9 +164,9 @@ const PreFooterCta: React.FC = () => {
           <motion.div
             key={`mobile-${item.id}`}
             drag
-            dragConstraints={sectionRef}
-            dragElastic={0.08}
-            dragMomentum={false}
+            dragSnapToOrigin
+            dragElastic={0.45}
+            dragTransition={{ bounceStiffness: 260, bounceDamping: 22 }}
             initial={{ rotate: item.rotate * 0.4 }}
             whileDrag={{ scale: 1.05, zIndex: 50, cursor: "grabbing" }}
             className="bg-white p-1.5 pb-3 border-2 border-black shadow-md cursor-grab touch-none"

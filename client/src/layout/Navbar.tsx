@@ -94,10 +94,10 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
                   >
                     <div className="bg-white/10 backdrop-blur-2xl border border-white/15 rounded-2xl py-2 px-2 shadow-2xl flex flex-col gap-1 text-center">
                       {[
-                        { title: "MEDIA", href: "#services-section" },
-                        { title: "360° DIGITALS", href: "#services-section" },
-                        { title: "STUDIOS", href: "#services-section" },
-                        { title: "EXPERIENTIAL", href: "#services-section" },
+                        { title: "MEDIA", href: "/media" },
+                        { title: "360° DIGITALS", href: "/360-digitals" },
+                        { title: "STUDIOS", href: "/studio" },
+                        { title: "EXPERIENTIAL", href: "/experiential" },
                       ].map((item) => (
                         <button
                           key={item.title}
@@ -116,11 +116,7 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
 
             {/* PORTFOLIO */}
             <a
-              href="#portfolio-section"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavClick("#portfolio-section");
-              }}
+              href="/portfolio"
               className={navPillClass}
             >
               PORTFOLIO

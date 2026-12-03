@@ -60,11 +60,7 @@ const Homepage: React.FC = () => {
         />
         <BlogSection />
 
-        {/* Step 7: Pre-Footer CTA */}
-        <SectionHeader
-          title="WORK WITH US!"
-          theme="light"
-        />
+        {/* Step 7: Pre-Footer CTA */}    
         <PreFooterCta />
 
         {/* Global Footer */}

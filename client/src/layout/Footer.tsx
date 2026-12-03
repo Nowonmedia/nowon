@@ -16,15 +16,15 @@ interface FooterLinkItem {
 }
 
 const SERVICE_LINKS: FooterLinkItem[] = [
-  { label: "Now On Media", href: "/services#media" },
-  { label: "Now On Studios", href: "/services#studios" },
-  { label: "Now On 360° Digitals", href: "/services#360-digitals" },
-  { label: "Now On Experiential", href: "/services#experiential" },
+  { label: "Now On Media", href: "/media" },
+  { label: "Now On Studios", href: "/studio" },
+  { label: "Now On 360° Digitals", href: "/360-digitals" },
+  { label: "Now On Experiential", href: "/experiential" },
 ];
 
 const COMPANY_LINKS: FooterLinkItem[] = [
   { label: "About Us", href: "/about-us" },
-  { label: "Case Studies", href: "/#portfolio-section" },
+  { label: "Case Studies", href: "/portfolio" },
   { label: "Blog", href: "/blog" },
 ];
 

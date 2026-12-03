@@ -30,7 +30,7 @@ const teamMembers: TeamMember[] = [
     photo: "https://framerusercontent.com/images/2X8WOHqgYhe7uqlowzK29yK7Y.png",
   },
   {
-    name: "Evans Evanson",
+    name: "EVANS EVANSON",
     role: "Graphics Designer",
     photo: "https://framerusercontent.com/images/5TbLCfyE440Nq72EK57sKLcC2k.png",
   },
@@ -48,8 +48,8 @@ const AboutTeamSection: React.FC = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <SectionBadge label="THE TEAM" shadowColor="#66CC33" />
 
-            <h2 className="font-gobold font-bold uppercase tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white leading-tight">
-              MEET THE MINDS BEHIND THE NAME
+            <h2 className="heading-h2 text-white">
+              MEET THE MINDS <br /> BEHIND THE NAME
             </h2>
 
             <p className="mt-4 font-poppins text-white/70 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
@@ -58,36 +58,42 @@ const AboutTeamSection: React.FC = () => {
           </div>
 
           {/* David Musa Feature */}
-          <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-14 items-center">
-            {/* Left: Overlapping Photos with Green Circle Graphic */}
-            <div className="md:col-span-6 flex justify-center relative">
-              <div className="relative w-72 sm:w-80 h-80 sm:h-96">
-                {/* Secondary tilted photo behind */}
-                <div className="absolute top-2 right-2 w-56 sm:w-64 h-64 sm:h-76 border-2 border-white/20 overflow-hidden shadow-2xl transform rotate-6 bg-neutral-900">
-                  <img
-                    src="https://framerusercontent.com/images/n3c5N7vuvkf0iGoZg5MLYYQsQ0.png"
-                    alt="David Musa behind the scenes"
-                    className="w-full h-full object-cover grayscale"
-                  />
+          <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            {/* Left: Two Overlapping Polaroids matching screenshot */}
+            <div className="lg:col-span-7 flex justify-center items-center py-6">
+              <div className="relative w-80 sm:w-96 md:w-105 h-84 sm:h-96 md:h-105 select-none">
+                {/* Back Polaroid: David Musa Behind-the-Scenes Photo */}
+                <div className="absolute right-0 sm:right-2 top-2 sm:top-4 w-52 sm:w-64 md:w-72 bg-white p-2.5 pb-5 border-2 border-black shadow-2xl transform rotate-14 z-10">
+                  <div className="w-full aspect-square overflow-hidden bg-neutral-900 border border-black/15">
+                    <img
+                      src="https://framerusercontent.com/images/biT9UA3R6RVZfRRtZOXRfkD1eJs.png"
+                      alt="David Musa behind the scenes"
+                      className="w-full h-full object-cover grayscale"
+                    />
+                  </div>
+                  <p className="mt-2 font-hand text-center text-xs sm:text-sm text-neutral-900 leading-none">
+                    Creative Director
+                  </p>
                 </div>
 
-                {/* Main front photo with neon green circle */}
-                <div className="absolute bottom-0 left-0 w-60 sm:w-72 h-72 sm:h-84 border-2 border-white bg-neutral-950 shadow-2xl p-4 flex items-center justify-center overflow-hidden">
-                  <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-full bg-brand-green absolute" />
-                  <img
-                    src="https://framerusercontent.com/images/biT9UA3R6RVZfRRtZOXRfkD1eJs.png"
-                    alt="David Musa - Creative Director"
-                    className="relative z-10 w-full h-full object-contain grayscale"
-                  />
+                {/* Front Polaroid: David Musa with Green Circle Graphic */}
+                <div className="absolute left-0 sm:left-2 bottom-0 w-52 sm:w-64 md:w-72 bg-white p-2.5 pb-5 border-2 border-black shadow-2xl transform -rotate-10 z-20">
+                  <div className="w-full aspect-square relative flex items-center justify-center overflow-hidden bg-white border border-black/15">
+                    <img
+                      src="https://framerusercontent.com/images/n3c5N7vuvkf0iGoZg5MLYYQsQ0.png"
+                      alt="David Musa - Creative Director"
+                      className="relative z-10 w-full h-full object-contain"
+                    />
+                  </div>
+                  <p className="mt-2 font-hand text-center text-xs sm:text-sm text-neutral-900 leading-none">
+                    Creative Director
+                  </p>
                 </div>
               </div>
             </div>
 
             {/* Right: Bio & Info */}
-            <div className="md:col-span-6 flex flex-col items-start">
-              <span className="font-poppins text-xs sm:text-sm font-semibold uppercase tracking-widest text-brand-green mb-2">
-                Creative Director
-              </span>
+            <div className="lg:col-span-5 flex flex-col items-start text-left">
               <h3 className="font-gobold text-4xl sm:text-5xl lg:text-6xl font-bold uppercase text-white tracking-tight leading-none mb-4">
                 DAVID MUSA
               </h3>
@@ -114,7 +120,7 @@ const AboutTeamSection: React.FC = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <SectionBadge label="THE TEAM" shadowColor="#663366" />
 
-            <h2 className="font-gobold font-bold uppercase tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black leading-tight">
+            <h2 className="heading-h2 text-black">
               THE REST OF THE TEAM
             </h2>
           </div>
@@ -124,23 +130,26 @@ const AboutTeamSection: React.FC = () => {
             {teamMembers.map((member, idx) => (
               <div
                 key={idx}
-                className="w-full sm:w-[280px] md:w-[300px] flex flex-col items-center text-center"
+                className="w-full sm:w-70 md:w-75 flex flex-col items-center text-center select-none"
               >
-                {/* Square Frame with Green Circle Graphic */}
-                <div className="w-full aspect-square border-2 border-black bg-white flex items-center justify-center p-4 shadow-[6px_6px_0px_#000000] relative overflow-hidden group">
-                  <div className="w-40 h-40 sm:w-44 sm:h-44 rounded-full bg-brand-green absolute transition-transform duration-300 group-hover:scale-110" />
-                  <img
-                    src={member.photo}
-                    alt={member.name}
-                    className="relative z-10 w-full h-full object-contain grayscale"
-                  />
+                {/* Polaroid Frame without shadows */}
+                <div className="w-full bg-white p-2.5 sm:p-3 pb-4 sm:pb-5 border-2 border-black rounded-none shadow-none">
+                  <div className="w-full aspect-square relative flex items-center justify-center overflow-hidden bg-white">
+                    {/* Member photo already has the pure brand green circle with transparent corners */}
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  {/* Position shown on the card itself */}
+                  <p className="mt-2.5 font-hand text-xs sm:text-sm text-neutral-900 leading-none">
+                    {member.role}
+                  </p>
                 </div>
 
-                {/* Role & Name */}
-                <span className="mt-4 font-poppins text-xs text-neutral-600 font-medium">
-                  {member.role}
-                </span>
-                <h4 className="mt-1 font-gobold text-xl sm:text-2xl font-bold uppercase text-black tracking-wide">
+                {/* Name underneath */}
+                <h4 className="mt-3 font-gobold text-2xl sm:text-3xl font-bold uppercase text-black tracking-wide leading-tight">
                   {member.name}
                 </h4>
               </div>

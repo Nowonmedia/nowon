@@ -5,25 +5,53 @@ const pillars = [
     title: "CREATIVITY",
     description:
       "We bring bold ideas to life through visuals that connect and inspire.",
-    accent: "#66CC33",
+    activeColorClass: "group-hover:bg-brand-green",
+    // 4x4 pixel grid forming "C"
+    grid: [
+      1, 1, 1, 0,
+      1, 0, 0, 0,
+      1, 0, 0, 1,
+      1, 1, 1, 0,
+    ],
   },
   {
     title: "AGILITY",
     description:
       "Our team adapts fast, scaling up, down, and sideways to meet your goals.",
-    accent: "#0388A6",
+    activeColorClass: "group-hover:bg-brand-purple",
+    // 4x4 pixel grid forming "A"
+    grid: [
+      1, 1, 1, 0,
+      1, 0, 0, 1,
+      1, 1, 1, 1,
+      1, 0, 0, 1,
+    ],
   },
   {
     title: "INTEGRITY",
     description:
       "Clear process, honest work, and quality you can count on, every time.",
-    accent: "#663366",
+    activeColorClass: "group-hover:bg-brand-black",
+    // 4x4 pixel grid forming "I"
+    grid: [
+      1, 1, 1, 1,
+      0, 1, 1, 0,
+      0, 1, 1, 0,
+      1, 1, 1, 1,
+    ],
   },
   {
     title: "RESULTS",
     description:
       "We care about impact, not just output. Your objectives drive our execution.",
-    accent: "#F15A24",
+    activeColorClass: "group-hover:bg-brand-green",
+    // 4x4 pixel grid forming "R"
+    grid: [
+      1, 1, 1, 0,
+      1, 0, 0, 1,
+      1, 1, 1, 1,
+      1, 0, 1, 0,
+    ],
   },
 ];
 
@@ -60,28 +88,39 @@ const AboutPillarsSection: React.FC = () => {
       <div className="max-w-360 2xl:max-w-400 mx-auto px-8 sm:px-14 lg:px-20 xl:px-28">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-16">
-          <h2 className="font-gobold font-bold uppercase tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black leading-tight">
+          <h2 className="heading-h2 text-black">
             WHAT WE STAND ON
           </h2>
-          <p className="mt-4 font-poppins text-neutral-600 text-sm sm:text-base leading-relaxed">
+          <p className="mt-4 font-poppins text-neutral-600 text-sm sm:text-xl leading-relaxed">
             Our values shape how we work, create, and collaborate. They guide every project, every partnership, and every piece of content. Because great results start with a strong foundation.
           </p>
         </div>
 
-        {/* 4 Pillars Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        {/* 4 Pillars Grid: 1 on mobile, 2 on tablet, 4 on one line on large screens */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-black border border-black">
           {pillars.map((pillar, idx) => (
             <div
               key={idx}
-              className="border-2 border-black bg-white p-6 sm:p-8 flex flex-col justify-between shadow-[5px_5px_0px_#000000] rounded-none hover:-translate-y-1 transition-transform duration-300"
+              className="group bg-white p-6 sm:p-8 flex flex-col justify-between rounded-none cursor-pointer"
             >
               <div>
-                <h3 className="font-gobold text-2xl sm:text-3xl font-bold uppercase text-black tracking-wide">
+                <h3 className="font-gobold text-3xl sm:text-4xl xl:text-5xl font-bold uppercase text-black tracking-wide">
                   {pillar.title}
                 </h3>
-                {/* Visual Block Placeholder matching screenshot */}
-                <div className="w-full h-40 bg-neutral-200 border border-black/20 my-6" />
-                <p className="font-poppins text-neutral-700 text-sm leading-relaxed">
+                {/* 4x4 Grey Box: solid grey initially, reveals pixel-block letter on hover */}
+                <div className="w-full h-44 sm:h-48 my-6 grid grid-cols-4 grid-rows-4 select-none overflow-hidden">
+                  {pillar.grid.map((cell, cellIdx) => (
+                    <div
+                      key={cellIdx}
+                      className={`w-full h-full bg-[#D9D9D9] transition-colors duration-300 ${
+                        cell === 1
+                          ? pillar.activeColorClass
+                          : "group-hover:bg-white"
+                      }`}
+                    />
+                  ))}
+                </div>
+                <p className="font-poppins text-neutral-700 text-sm md:text-base leading-relaxed">
                   {pillar.description}
                 </p>
               </div>
@@ -98,7 +137,7 @@ const AboutPillarsSection: React.FC = () => {
                 transform: `rotate(${photo.rotate}deg)`,
                 zIndex: idx + 1,
               }}
-              className="bg-white p-2.5 sm:p-3 pb-6 border-2 border-black shadow-lg rounded-none w-44 sm:w-52 md:w-60 shrink-0 hover:rotate-0 hover:scale-105 hover:z-30 transition-all duration-300 cursor-pointer select-none"
+              className="bg-white p-2.5 sm:p-3 pb-6 border border-black shadow-lg rounded-none w-44 sm:w-52 md:w-60 shrink-0 hover:rotate-0 hover:scale-105 hover:z-30 transition-all duration-300 cursor-pointer select-none"
             >
               <div className="w-full aspect-4/3 overflow-hidden bg-neutral-100">
                 <img

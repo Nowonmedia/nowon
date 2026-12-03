@@ -5,7 +5,6 @@ import AboutImpactSection from "../components/about/AboutImpactSection";
 import AboutPillarsSection from "../components/about/AboutPillarsSection";
 import AboutProcessSection from "../components/about/AboutProcessSection";
 import AboutTeamSection from "../components/about/AboutTeamSection";
-import SectionHeader from "../ui/SectionHeader";
 import PreFooterCta from "../layout/PreFooterCta";
 import Footer from "../layout/Footer";
 import BottomNowOnShowcase from "../layout/BottomNowOnShowcase";
@@ -38,7 +37,6 @@ const AboutPage: React.FC = () => {
         <AboutTeamSection />
 
         {/* Section 6: Pre-Footer CTA */}
-        <SectionHeader title="WORK WITH US!" theme="light" />
         <PreFooterCta />
 
         {/* Global Footer */}
