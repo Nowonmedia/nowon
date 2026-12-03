@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { PenTool } from "lucide-react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import SectionHeader from "../ui/SectionHeader";
 import SplitCtaButton from "../ui/SplitCtaButton";
@@ -289,9 +290,23 @@ const DigitalServicesPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Now On 360° Digitals | Digital Strategy, Brand Design & Performance Marketing"
+        description="Full-funnel digital marketing agency in Lagos offering website & web app development, paid digital ads, campaign strategy, content creation, social media, influencer activation, CRM, analytics, and brand designing."
+        keywords="digital marketing agency Lagos, web development Nigeria, social media management Lagos, brand design agency Nigeria, influencer marketing Lagos, performance marketing"
+        canonicalPath="/360-digitals"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Now On 360° Digitals",
+          provider: { "@type": "Organization", name: "Now On Media" },
+          areaServed: "Nigeria",
+          serviceType: "Digital Marketing, Web Development, Brand Designing, Social Media Management",
+        }}
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             1. HERO SECTION (GREEN TEXTURED BACKGROUND + FILMSTRIP VIDEO)
             ======================================================== */}

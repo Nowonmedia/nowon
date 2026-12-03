@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import SectionHeader from "../ui/SectionHeader";
 import SplitCtaButton from "../ui/SplitCtaButton";
@@ -303,9 +304,23 @@ const ExperientialPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Now On Experiential | Brand Activations, Events & Roadshows in Nigeria"
+        description="Experiential marketing agency in Lagos turning brand stories into immersive live experiences—BTL/ATL/TTL activations, in-store demos, sampling roadshows, corporate events, and pop-ups."
+        keywords="experiential marketing Nigeria, brand activations Lagos, event production Nigeria, roadshow agency Lagos, BTL marketing Nigeria, product launch events"
+        canonicalPath="/experiential"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Now On Experiential Marketing",
+          provider: { "@type": "Organization", name: "Now On Media" },
+          areaServed: "Nigeria",
+          serviceType: "Brand Activations, Event Production, Experience Design",
+        }}
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             1. HERO SECTION (GREEN TEXTURED BACKGROUND + 5-POLAROID FAN)
             ======================================================== */}

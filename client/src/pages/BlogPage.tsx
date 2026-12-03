@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useLayoutEffect } from "react";
 import { Link } from "react-router";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import Footer from "../layout/Footer";
 import BottomNowOnShowcase from "../layout/BottomNowOnShowcase";
@@ -48,9 +49,15 @@ const BlogPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Blog | Production Insights, Case Studies & Creative Stories"
+        description="Behind-the-scenes production breakdowns, TV commercial stories, and creative industry insights from Now On Media in Lagos, Nigeria."
+        keywords="Now On Media blog, video production behind the scenes Nigeria, TravelBeta TV commercial BBNaija, creative agency insights Lagos"
+        canonicalPath="/blog"
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             SPLIT BACKGROUND LAYER:
             Green background covers top header and extends down across

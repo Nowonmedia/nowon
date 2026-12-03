@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import SectionHeader from "../ui/SectionHeader";
 import SplitCtaButton from "../ui/SplitCtaButton";
@@ -282,9 +283,23 @@ const MediaPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Now On Media | TV Commercials, Documentaries & Video Production"
+        description="Flagship production house in Lagos, Nigeria specializing in TV commercials, documentaries, reality TV, corporate videos, motion graphics, and live event coverage."
+        keywords="video production Lagos, TV commercial production Nigeria, documentary filmmakers Lagos, reality TV production Nigeria, corporate video agency, motion graphics Lagos"
+        canonicalPath="/media"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Now On Media Production",
+          provider: { "@type": "Organization", name: "Now On Media" },
+          areaServed: "Nigeria",
+          serviceType: "Video Production, TV Commercials, Documentaries, Live Event Coverage",
+        }}
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             1. HERO SECTION (GREEN BACKGROUND + FILMSTRIP MARQUEE)
             ======================================================== */}

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionHeader from "../ui/SectionHeader";
 import SectionBadge from "../ui/SectionBadge";
 import SplitCtaButton from "../ui/SplitCtaButton";
@@ -188,9 +189,15 @@ const ServicesPage: React.FC = () => {
 
   return (
     <div className="relative bg-brand-black min-h-screen text-white selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Creative Services | Media, 360° Digitals, Studios & Experiential"
+        description="Explore Now On Media's four core service divisions: cinematic media production, 360° digital marketing, fully equipped production studios, and experiential brand activations in Lagos, Nigeria."
+        keywords="creative services Lagos, media production Nigeria, 360 digital marketing agency, studio rental Gbagada, experiential marketing services Nigeria"
+        canonicalPath="/services"
+      />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* ========================================================
             HERO SECTION (FULL-BLEED BACKGROUND PHOTO + CENTERED TEXT)
             ======================================================== */}

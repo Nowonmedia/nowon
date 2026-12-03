@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { ArrowRight, Play, ExternalLink } from "lucide-react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import PreFooterCta from "../layout/PreFooterCta";
 import Footer from "../layout/Footer";
@@ -282,9 +283,15 @@ const PortfolioPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Portfolio | Video Productions, Brand Campaigns & Stills"
+        description="Explore Now On Media's portfolio of TV commercials, branded podcasts, experiential activations, and digital campaigns for Coca-Cola, NIVEA, Sony, Schweppes, ESPN, and Eucerin."
+        keywords="Now On Media portfolio, creative agency case studies Nigeria, video production showcase Lagos, brand campaigns Nigeria"
+        canonicalPath="/portfolio"
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             1. HERO SECTION (GREEN TEXTURED BACKGROUND + PORTFOLIO CUTOUT)
             ======================================================== */}

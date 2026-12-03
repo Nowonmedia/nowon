@@ -1,5 +1,6 @@
 import React from "react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import HomeExperience from "../components/home/HomeExperience";
 import SectionHeader from "../ui/SectionHeader";
 import AboutSection from "../components/home/AboutSection";
@@ -15,10 +16,27 @@ import BottomNowOnShowcase from "../layout/BottomNowOnShowcase";
 const Homepage: React.FC = () => {
   return (
     <div className="relative bg-brand-black min-h-screen text-white selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Now On Media | Creative Production, 360° Digital, Studio & Experiential Agency in Lagos"
+        description="Now On Media is a full-service creative agency in Lagos, Nigeria helping brands tell stories that stick through cinematic video production, 360° digital marketing, studio rental, and experiential activations."
+        keywords="Now On Media, creative agency Lagos, video production Nigeria, TV commercials Lagos, 360 digital marketing, studio rental Lagos, experiential marketing Nigeria"
+        canonicalPath="/"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Now On Media",
+          url: "https://nowon.media",
+          potentialAction: {
+            "@type": "SearchAction",
+            target: "https://nowon.media/portfolio?q={search_term_string}",
+            "query-input": "required name=search_term_string",
+          },
+        }}
+      />
       {/* Global Navbar */}
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Step 1: Intro Curtain & Hero Video Section */}
         <HomeExperience />
 

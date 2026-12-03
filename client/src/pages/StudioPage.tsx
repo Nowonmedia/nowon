@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import SectionHeader from "../ui/SectionHeader";
 import SplitCtaButton from "../ui/SplitCtaButton";
@@ -257,9 +258,23 @@ const StudioPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Now On Studios | Podcast, Video & Photography Studio Rental in Lagos"
+        description="Plug-and-create production studio in Gbagada, Lagos with controlled acoustics, professional lighting, multi-camera podcast rigs, photography backdrops, and live streaming."
+        keywords="studio rental Lagos, podcast studio Gbagada Lagos, photography studio Lagos, video production studio Nigeria, multi-camera podcast recording"
+        canonicalPath="/studio"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Now On Studios",
+          provider: { "@type": "LocalBusiness", name: "Now On Media", address: "33 Oguntona Crescent, Gbagada, Lagos" },
+          areaServed: "Lagos, Nigeria",
+          serviceType: "Studio Rental, Podcast Production, Photography Studio",
+        }}
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             1. HERO SECTION (BRAND PURPLE + 3-PHOTO STUDIO COLLAGE)
             ======================================================== */}

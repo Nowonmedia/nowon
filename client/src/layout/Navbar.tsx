@@ -40,6 +40,12 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
 
   return (
     <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-brand-green focus:text-black focus:px-4 focus:py-2 focus:rounded-full focus:font-gobold focus:tracking-wider"
+      >
+        Skip to main content
+      </a>
       <header
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
           isScrolled
@@ -208,11 +214,15 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
             transition={{ duration: 0.2 }}
             className="fixed inset-0 z-30 bg-brand-black/98 backdrop-blur-2xl flex flex-col justify-between px-6 pt-24 pb-8 lg:hidden"
           >
-            <div className="flex flex-col gap-3 mt-4">
+            <div className="flex flex-col gap-2 mt-4 overflow-y-auto">
               {[
                 { label: "ABOUT", href: "/about-us" },
                 { label: "SERVICES", href: "/services" },
-                { label: "PORTFOLIO", href: "/#portfolio-section" },
+                { label: "— NOW ON MEDIA", href: "/media", sub: true },
+                { label: "— 360° DIGITALS", href: "/360-digitals", sub: true },
+                { label: "— STUDIOS", href: "/studio", sub: true },
+                { label: "— EXPERIENTIAL", href: "/experiential", sub: true },
+                { label: "PORTFOLIO", href: "/portfolio" },
                 { label: "CONTACT US", href: "/contact-us" },
                 { label: "BLOG", href: "/blog" },
               ].map((item) => (
@@ -220,10 +230,14 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
                   key={item.label}
                   type="button"
                   onClick={() => handleNavClick(item.href)}
-                  className="w-full text-left font-gobold text-2xl uppercase tracking-wider text-white hover:text-brand-green py-3 border-b border-white/10 flex items-center justify-between"
+                  className={`w-full text-left font-gobold uppercase tracking-wider hover:text-brand-green border-b border-white/10 flex items-center justify-between ${
+                    item.sub
+                      ? "text-lg text-zinc-300 py-2 pl-4"
+                      : "text-2xl text-white py-3"
+                  }`}
                 >
                   <span>{item.label}</span>
-                  <span className="text-zinc-500 text-sm">→</span>
+                  <span className="text-zinc-500 text-sm" aria-hidden="true">→</span>
                 </button>
               ))}
             </div>
@@ -275,6 +289,7 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
                 <button
                   type="button"
                   onClick={() => setIsSearchOpen(false)}
+                  aria-label="Close search"
                   className="text-zinc-400 hover:text-white cursor-pointer"
                 >
                   <X className="w-4 h-4" />
@@ -282,10 +297,11 @@ const Navbar: React.FC<NavbarProps> = ({ logoSrc = "/logo-white.webp" }) => {
               </div>
 
               <div className="flex items-center gap-3 mt-4">
-                <Search className="w-5 h-5 text-zinc-400" />
+                <Search className="w-5 h-5 text-zinc-400" aria-hidden="true" />
                 <input
                   type="text"
                   autoFocus
+                  aria-label="Search Now On Media"
                   placeholder="Type to search..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}

@@ -96,7 +96,7 @@ const PreFooterCta: React.FC<PreFooterCtaProps> = ({
   subtitle = "Whether you're filming your first company video or launching a regional campaign, we're ready to roll.",
 }) => {
   return (
-    <section className="relative w-full bg-white text-black pt-16 sm:pt-20 md:pt-24 pb-52 sm:pb-60 md:pb-68 lg:pb-76 overflow-hidden select-none">
+    <section className="relative w-full bg-white text-black pt-16 sm:pt-20 md:pt-24 pb-16 sm:pb-20 md:pb-76 lg:pb-84 overflow-hidden select-none">
       {/* Center Content */}
       <div className="relative z-30 max-w-360 2xl:max-w-400 mx-auto px-8 sm:px-14 lg:px-20 xl:px-28 pointer-events-none">
         <div className="text-center max-w-3xl mx-auto flex flex-col items-center">

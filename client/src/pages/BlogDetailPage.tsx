@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef, useLayoutEffect } from "react";
 import { useParams, Link, useNavigate } from "react-router";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import Footer from "../layout/Footer";
 import BottomNowOnShowcase from "../layout/BottomNowOnShowcase";
@@ -80,9 +81,27 @@ const BlogDetailPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title={post.title}
+        description={post.excerpt}
+        keywords={`${post.title}, Now On Media blog, creative production Nigeria`}
+        canonicalPath={`/blog/${post.slug}`}
+        ogImage={post.bannerImage}
+        ogType="article"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: post.title,
+          description: post.excerpt,
+          image: post.bannerImage,
+          datePublished: post.date,
+          author: { "@type": "Organization", name: "Now On Media" },
+          publisher: { "@type": "Organization", name: "Now On Limited" },
+        }}
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             SPLIT BACKGROUND LAYER:
             Green background covers top header and extends down across

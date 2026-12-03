@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useLayoutEffect } from "react";
 import Navbar from "../layout/Navbar";
+import SEO from "../components/common/SEO";
 import SectionBadge from "../ui/SectionBadge";
 import Footer from "../layout/Footer";
 import BottomNowOnShowcase from "../layout/BottomNowOnShowcase";
@@ -131,9 +132,15 @@ const ContactPage: React.FC = () => {
 
   return (
     <div className="relative bg-white min-h-screen text-black selection:bg-brand-green selection:text-black">
+      <SEO
+        title="Contact Us | Start a Project or Book a Discovery Call"
+        description="Get in touch with Now On Media in Gbagada, Lagos for video production, 360° digital campaigns, studio sessions, or experiential activations. Email hello@nowon.media or WhatsApp +234 816 715 8932."
+        keywords="contact Now On Media, book studio session Lagos, creative agency inquiry Nigeria, hello@nowon.media"
+        canonicalPath="/contact-us"
+      />
       <Navbar />
 
-      <main className="relative w-full">
+      <main id="main-content" className="relative w-full">
         {/* ========================================================
             SPLIT BACKGROUND LAYER:
             Green background extends dynamically from top down to Company/Brand Name field,

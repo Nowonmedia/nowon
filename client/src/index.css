@@ -136,3 +136,12 @@
   }
 }
 
+/* WCAG 2.3.3 Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-film-ltr,
+  .animate-film-rtl {
+    animation: none !important;
+  }
+}
+
