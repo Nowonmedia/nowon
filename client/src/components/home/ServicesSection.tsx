@@ -254,7 +254,7 @@ const ServicesSection: React.FC = () => {
             {/* Left Content: 2-line Headline + "ps: wer'e the table" */}
             <div className="flex-1 flex flex-col items-start select-none">
               {/* Larger Display Headline */}
-              <h2 className="font-gobold uppercase text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl tracking-tight ">
+              <h2 className="heading-h2 text-white">
                 <div>WHAT WE BRING TO THE</div>
                 <div>TABLE</div>
               </h2>

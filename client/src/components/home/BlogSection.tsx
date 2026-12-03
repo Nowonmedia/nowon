@@ -47,7 +47,7 @@ const BlogSection: React.FC = () => {
             <SectionBadge label="BLOGS" shadowColor="#663366" />
 
             {/* Title */}
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-7xl font-gobold uppercase text-black leading-[1.05]">
+            <h2 className="heading-h2 text-black">
               INSIGHTS & CASE STUDIES
             </h2>
 

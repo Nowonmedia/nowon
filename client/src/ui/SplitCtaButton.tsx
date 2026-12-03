@@ -88,6 +88,7 @@ const SplitCtaButton: React.FC<SplitCtaButtonProps> = ({
       onMouseLeave={() => setIsHovered(false)}
       onClick={handleClick}
       role="button"
+      aria-label={label}
       tabIndex={0}
       onKeyDown={(e) => {
         if (e.key === "Enter" || e.key === " ") {

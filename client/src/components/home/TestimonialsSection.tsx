@@ -56,7 +56,7 @@ const TestimonialsSection: React.FC = () => {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div className="max-w-2xl">
-            <h2 className="text-2xl sm:text-3xl md:text-5xl lg:text-7xl font-gobold uppercase text-white">
+            <h2 className="heading-h2 text-white">
               WHAT OUR CLIENTS SAY
             </h2>
 

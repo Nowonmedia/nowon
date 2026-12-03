@@ -1,5 +1,5 @@
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Delicious+Handrawn&family=Poppins:wght@300;400;500;600;700&display=swap');
+/* Google Fonts - Matching Framer Site (Bebas Neue, Work Sans, Inter, Delicious Handrawn) */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Delicious+Handrawn&family=Inter:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap');
 
 @import "tailwindcss";
 
@@ -8,12 +8,12 @@
   --color-brand-black: #0D0D0D;
   --color-brand-grey: #333333;
   --color-brand-purple: #663366;
-  --color-brand-green: #66CC33;
+  --color-brand-green: #69CC33;
   --color-brand-blue: #0388A6;
   --color-brand-orange: #F15A24;
 
-  --font-gobold: 'Gobold', 'Bebas Neue', sans-serif;
-  --font-poppins: 'Poppins', sans-serif;
+  --font-gobold: 'Bebas Neue', sans-serif;
+  --font-poppins: 'Work Sans', 'Inter', sans-serif;
   --font-hand: 'Delicious Handrawn', cursive;
 }
 
@@ -89,6 +89,59 @@
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+  }
+}
+
+/* Unified Site-Wide Typography Scale (Matching Framer Bebas Neue + Work Sans) */
+@layer components {
+  .heading-h1 {
+    font-family: var(--font-gobold);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 0.9;
+    @apply text-5xl sm:text-6xl md:text-[76px] lg:text-[88px] xl:text-[96px];
+  }
+
+  .heading-h2 {
+    font-family: var(--font-gobold);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    line-height: 0.95;
+    @apply text-4xl sm:text-5xl md:text-[56px] lg:text-[64px];
+  }
+
+  .heading-h3 {
+    font-family: var(--font-gobold);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    line-height: 1.02;
+    @apply text-2xl sm:text-3xl md:text-[34px];
+  }
+
+  .body-lead {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    line-height: 1.55;
+    @apply text-base sm:text-[17px] md:text-[18px];
+  }
+
+  .body-text {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    line-height: 1.6;
+    @apply text-sm sm:text-[15px] md:text-base;
+  }
+}
+
+/* WCAG 2.3.3 Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-film-ltr,
+  .animate-film-rtl {
+    animation: none !important;
   }
 }
 

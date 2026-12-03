@@ -50,7 +50,7 @@ const AboutSection: React.FC<AboutSectionProps> = ({
             </div>
 
             {/* 3-Line Headline matching exact screenshot */}
-            <h2 className="font-gobold font-bold uppercase tracking-tight text-brand-black text-2xl sm:text-3xl md:text-4xl lg:text-6xl leading-[0.95]">
+            <h2 className="heading-h2 text-brand-black">
               {/* Line 1 */}
               <div>WE&apos;RE NOW ON MEDIA,</div>
 

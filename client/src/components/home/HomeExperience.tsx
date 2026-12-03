@@ -157,7 +157,7 @@ const HomeExperience: React.FC<HomeExperienceProps> = ({
         {/* Hero Main Content with Uniform max-w-360 Container */}
         <div className="relative z-10 max-w-360 2xl:max-w-400 mx-auto w-full px-8 sm:px-14 lg:px-20 xl:px-28 flex flex-col items-start gap-2 my-auto">
           {/* Main Headline */}
-          <h1 className="text-white text-5xl sm:text-3xl md:text-4xl lg:text-6xl xl:text-8xl font-gobold font-semibold uppercase tracking-tight leading-[0.9] text-left drop-shadow-xl">
+          <h1 className="heading-h1 text-white text-left drop-shadow-xl">
             A FULL-SERVICE CREATIVE <br />
             MEDIA AGENCY
           </h1>

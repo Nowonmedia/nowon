@@ -67,10 +67,10 @@ const BookCallCta: React.FC = () => {
         <div className="mt-14 sm:mt-18 md:mt-22 flex flex-col lg:flex-row items-center justify-between gap-14 lg:gap-12">
           {/* Left Side */}
           <div className="w-full lg:w-1/2 flex flex-col items-start text-left">
-            <h2 className="font-gobold font-bold uppercase tracking-tight text-white text-4xl sm:text-5xl md:text-7xl leading-none">
+            <h2 className="heading-h2 text-white">
               BOOK A CALL
             </h2>
-            <p className="mt-4 font-poppins text-zinc-300 text-sm sm:text-lg leading-relaxed max-w-md font-normal">
+            <p className="mt-4 text-zinc-300 body-lead max-w-md">
               We&rsquo;re a full-service creative agency helping brands tell
               stories that stick, through cinematic video production, digital
               marketing, branded content, and immersive experiences.
@@ -104,7 +104,7 @@ const BookCallCta: React.FC = () => {
               </div>
 
               {/* Top / Front Polaroid: Photoshoots */}
-              <div className="absolute left-0 sm:left-3 top-0 w-44 sm:w-52 md:w-56 bg-white p-2 sm:p-2.5 pb-4 sm:pb-5 border-2 border-black shadow-2xl transform -rotate-[12deg] hover:rotate-0 hover:scale-105 hover:z-30 transition-all duration-300 z-20 cursor-pointer">
+              <div className="absolute left-0 sm:left-3 top-0 w-44 sm:w-52 md:w-56 bg-white p-2 sm:p-2.5 pb-4 sm:pb-5 border-2 border-black shadow-2xl transform -rotate-12 hover:rotate-0 hover:scale-105 hover:z-30 transition-all duration-300 z-20 cursor-pointer">
                 <div className="w-full aspect-4/3 overflow-hidden bg-neutral-200 border border-black/15">
                   <img
                     src="https://framerusercontent.com/images/GeRWv5CybqJ8OM82RBiuWTDLUZk.jpg?scale-down-to=1024"

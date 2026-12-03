@@ -168,7 +168,7 @@ const ProjectsSection: React.FC = () => {
             </div>
 
             {/* Title with exact typography */}
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-7xl font-gobold font-medium uppercase text-black leading-1.05">
+            <h2 className="heading-h2 text-black">
               Projects We’ve <br /> Switched On
             </h2>
 
